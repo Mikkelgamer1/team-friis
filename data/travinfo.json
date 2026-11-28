@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-11-28T12:55:12.343Z",
+ "opdateret": "2026-11-28T21:53:15.103Z",
  "traener": {
   "foedt": 1983,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 222,
-   "sejre": 26,
+   "starter": 224,
+   "sejre": 27,
    "toer": 32,
    "treer": 26,
    "procent": 12,
-   "praemier": 810850
+   "praemier": 820600
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 302,
-   "sejre": 35,
+   "starter": 305,
+   "sejre": 36,
    "toer": 39,
    "treer": 32,
    "procent": 12,
-   "praemier": 1049000
+   "praemier": 1060250
   },
   {
    "aar": 2025,
@@ -101,8 +101,8 @@
   }
  ],
  "kuskSejre": {
-  "antal": 1002,
-  "til": "2026-11-18-05"
+  "antal": 1003,
+  "til": "2026-11-28-06"
  },
  "heste": [
   {
@@ -113,9 +113,9 @@
    "foedt": "2015-05-10",
    "far": "Wishing Stone (US)",
    "mor": "Dia Østervang",
-   "starter": 114,
+   "starter": 115,
    "placeringer": "15-15-19",
-   "praemier": 826169,
+   "praemier": 829919,
    "rekord": "14,9m 15,8l 11,6ak 11,9am 14,2al"
   },
   {
@@ -204,9 +204,9 @@
    "foedt": "2022-04-11",
    "far": "Bvlgari Peak",
    "mor": "Gianina (SE)",
-   "starter": 26,
-   "placeringer": "4-3-4",
-   "praemier": 90923,
+   "starter": 27,
+   "placeringer": "5-3-4",
+   "praemier": 96923,
    "rekord": "16,8m 14,0ak *13,9am"
   },
   {
@@ -458,6 +458,30 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838450-652943",
+   "dato": "2026-11-28",
+   "bane": "Ål",
+   "loeb": 6,
+   "hestId": 652943,
+   "hest": "Le Mans",
+   "placering": "1",
+   "tid": "14,0a",
+   "distance": 1640,
+   "praemie": 6000
+  },
+  {
+   "id": "838452-638223",
+   "dato": "2026-11-28",
+   "bane": "Ål",
+   "loeb": 3,
+   "hestId": 638223,
+   "hest": "Diamant Østervang",
+   "placering": "4",
+   "tid": "14,7a",
+   "distance": 2140,
+   "praemie": 3750
+  },
   {
    "id": "838436-653984",
    "dato": "2026-11-27",
@@ -3952,22 +3976,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-11-28",
-   "bane": "Ål",
-   "loeb": 3,
-   "hestId": 638223,
-   "hest": "Diamant Østervang",
-   "kusk": "Morten Friis"
-  },
-  {
-   "dato": "2026-11-28",
-   "bane": "Ål",
-   "loeb": 6,
-   "hestId": 652943,
-   "hest": "Le Mans",
-   "kusk": "Morten Friis"
-  },
   {
    "dato": "2026-11-30",
    "bane": "Sk",
