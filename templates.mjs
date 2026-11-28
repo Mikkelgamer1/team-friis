@@ -311,7 +311,7 @@ ${bund(o)}
 `;
 }
 
-// Sidehoved på undersider: mørkt felt med et af stallens billeder bagved, stor titel og nøgletal som "chips".
+// Sidehoved på undersider: mørkt felt med et af staldens billeder bagved, stor titel og nøgletal som "chips".
 // `figur` = [billede, alt]: et indrammet foto til højre i stedet for et baggrundsfoto (til billeder, der er for små til fuld bredde)
 const sidehoved = ({ sti, h1, tekst, foto, pos = '50% 50%', chips = [], figur }) => `
 <section class="sidehoved${figur ? ' sidehoved--figur' : ''}">
