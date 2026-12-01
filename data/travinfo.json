@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-11-30T15:16:28.346Z",
+ "opdateret": "2026-12-01T22:31:44.763Z",
  "traener": {
   "foedt": 1983,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 224,
-   "sejre": 27,
+   "starter": 227,
+   "sejre": 28,
    "toer": 32,
    "treer": 26,
    "procent": 12,
-   "praemier": 820600
+   "praemier": 835600
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 305,
+   "starter": 308,
    "sejre": 36,
    "toer": 39,
-   "treer": 32,
+   "treer": 33,
    "procent": 12,
-   "praemier": 1060250
+   "praemier": 1068750
   },
   {
    "aar": 2025,
@@ -152,9 +152,9 @@
    "foedt": "2022-03-31",
    "far": "Maharajah (SE)",
    "mor": "Ballymena (SE)",
-   "starter": 9,
+   "starter": 10,
    "placeringer": "0-2-0",
-   "praemier": 42537,
+   "praemier": 45037,
    "rekord": "17,1m 15,6am"
   },
   {
@@ -230,9 +230,9 @@
    "foedt": "2022-04-19",
    "far": "Gentle Tilly (SE)",
    "mor": "Flight Surgeon (US)",
-   "starter": 27,
+   "starter": 28,
    "placeringer": "2-7-5",
-   "praemier": 95750,
+   "praemier": 98250,
    "rekord": "19,7k 20,0m 14,3ak 15,1am"
   },
   {
@@ -321,10 +321,10 @@
    "foedt": "2023-05-10",
    "far": "Brillantissime (FR)",
    "mor": "Dark Dust",
-   "starter": 1,
-   "placeringer": "0-0-0",
-   "praemier": 0,
-   "rekord": ""
+   "starter": 2,
+   "placeringer": "1-0-0",
+   "praemier": 10000,
+   "rekord": "*20,2m"
   },
   {
    "id": 657899,
@@ -458,6 +458,42 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838463-661285",
+   "dato": "2026-11-30",
+   "bane": "Sk",
+   "loeb": 4,
+   "hestId": 661285,
+   "hest": "Huff N Puff (SE)",
+   "placering": "4",
+   "tid": "18,3a",
+   "distance": 2060,
+   "praemie": 2500
+  },
+  {
+   "id": "838464-653138",
+   "dato": "2026-11-30",
+   "bane": "Sk",
+   "loeb": 3,
+   "hestId": 653138,
+   "hest": "Lærke D",
+   "placering": "4",
+   "tid": "18,3a",
+   "distance": 2060,
+   "praemie": 2500
+  },
+  {
+   "id": "838453-656270",
+   "dato": "2026-11-30",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 656270,
+   "hest": "Music",
+   "placering": "1",
+   "tid": "20,2g",
+   "distance": 2000,
+   "praemie": 10000
+  },
   {
    "id": "838450-652943",
    "dato": "2026-11-28",
@@ -3977,30 +4013,6 @@
  ],
  "kommende": [
   {
-   "dato": "2026-11-30",
-   "bane": "Sk",
-   "loeb": 1,
-   "hestId": 656270,
-   "hest": "Music",
-   "kusk": "Birger Jørgensen"
-  },
-  {
-   "dato": "2026-11-30",
-   "bane": "Sk",
-   "loeb": 3,
-   "hestId": 653138,
-   "hest": "Lærke D",
-   "kusk": "Morten Friis"
-  },
-  {
-   "dato": "2026-11-30",
-   "bane": "Sk",
-   "loeb": 4,
-   "hestId": 661285,
-   "hest": "Huff N Puff (SE)",
-   "kusk": "Morten Friis"
-  },
-  {
    "dato": "2026-12-04",
    "bane": "Od",
    "loeb": 1,
@@ -4014,6 +4026,54 @@
    "loeb": 2,
    "hestId": 658341,
    "hest": "Niiko Lane (SE)",
+   "kusk": "Morten Friis"
+  },
+  {
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 657569,
+   "hest": "Mayidancenow",
+   "kusk": "Morten Friis"
+  },
+  {
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 5,
+   "hestId": 653984,
+   "hest": "Major Love (NL)",
+   "kusk": "Morten Friis"
+  },
+  {
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 1,
+   "hestId": 656269,
+   "hest": "Melody",
+   "kusk": "Birger Jørgensen"
+  },
+  {
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 4,
+   "hestId": 652274,
+   "hest": "M T Top Notch (SE)",
+   "kusk": "Morten Friis"
+  },
+  {
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 7,
+   "hestId": 651984,
+   "hest": "Kal El",
+   "kusk": "Peter Ø. Andersen"
+  },
+  {
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 8,
+   "hestId": 661320,
+   "hest": "Jay Jay Zet (SE)",
    "kusk": "Morten Friis"
   }
  ]
