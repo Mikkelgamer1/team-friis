@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-04T05:09:05.391Z",
+ "opdateret": "2026-12-05T13:15:10.855Z",
  "traener": {
   "foedt": 1983,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 227,
+   "starter": 229,
    "sejre": 28,
    "toer": 32,
    "treer": 26,
    "procent": 12,
-   "praemier": 835600
+   "praemier": 838100
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 308,
+   "starter": 311,
    "sejre": 36,
-   "toer": 39,
+   "toer": 40,
    "treer": 33,
    "procent": 12,
-   "praemier": 1068750
+   "praemier": 1076250
   },
   {
    "aar": 2025,
@@ -132,6 +132,19 @@
    "rekord": ""
   },
   {
+   "id": 661790,
+   "navn": "Elijah Wibb (SE)",
+   "alder": 1,
+   "koen": "Hingst",
+   "foedt": "2025-04-19",
+   "far": "Readly Express (SE)",
+   "mor": "Spicy Chocolate (US)",
+   "starter": 0,
+   "placeringer": "0-0-0",
+   "praemier": 0,
+   "rekord": ""
+  },
+  {
    "id": 647771,
    "navn": "Hokita",
    "alder": 7,
@@ -156,19 +169,6 @@
    "placeringer": "0-2-0",
    "praemier": 45037,
    "rekord": "17,1m 15,6am"
-  },
-  {
-   "id": 648851,
-   "navn": "Imagine Light",
-   "alder": 6,
-   "koen": "Hoppe",
-   "foedt": "2020-03-23",
-   "far": "Classic Photo (US)",
-   "mor": "Victoria Light",
-   "starter": 34,
-   "placeringer": "2-7-4",
-   "praemier": 105500,
-   "rekord": "17,4m 13,2ak 15,2am"
   },
   {
    "id": 661320,
@@ -360,7 +360,7 @@
    "foedt": "2023-05-22",
    "far": "International Moni (US)",
    "mor": "Tango Brodda (SE)",
-   "starter": 9,
+   "starter": 10,
    "placeringer": "1-1-1",
    "praemier": 15500,
    "rekord": "19,4k 18,9m 17,1ak 16,4am"
@@ -418,6 +418,19 @@
    "rekord": ""
   },
   {
+   "id": 660589,
+   "navn": "Tactical Hangover (SE)",
+   "alder": 2,
+   "koen": "Hingst",
+   "foedt": "2024-03-22",
+   "far": "Tactical Landing (US)",
+   "mor": "Leet Hanover (US)",
+   "starter": 0,
+   "placeringer": "0-0-0",
+   "praemier": 0,
+   "rekord": ""
+  },
+  {
    "id": 659965,
    "navn": "Thorin E P (DE)",
    "alder": 3,
@@ -425,10 +438,10 @@
    "foedt": "2023-05-05",
    "far": "Tobin Kronos (IT)",
    "mor": "Jana Greenwood (DE)",
-   "starter": 0,
+   "starter": 1,
    "placeringer": "0-0-0",
-   "praemier": 0,
-   "rekord": ""
+   "praemier": 2500,
+   "rekord": "18,3am"
   },
   {
    "id": 661835,
@@ -458,6 +471,30 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838550-658341",
+   "dato": "2026-12-04",
+   "bane": "Od",
+   "loeb": 2,
+   "hestId": 658341,
+   "hest": "Niiko Lane (SE)",
+   "placering": "0",
+   "tid": "21,4ag",
+   "distance": 2140,
+   "praemie": 0
+  },
+  {
+   "id": "838548-659965",
+   "dato": "2026-12-04",
+   "bane": "Od",
+   "loeb": 1,
+   "hestId": 659965,
+   "hest": "Thorin E P (DE)",
+   "placering": "4",
+   "tid": "18,3a",
+   "distance": 2140,
+   "praemie": 2500
+  },
   {
    "id": "838463-661285",
    "dato": "2026-11-30",
@@ -4012,22 +4049,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-04",
-   "bane": "Od",
-   "loeb": 1,
-   "hestId": 659965,
-   "hest": "Thorin E P (DE)",
-   "kusk": "Morten Friis"
-  },
-  {
-   "dato": "2026-12-04",
-   "bane": "Od",
-   "loeb": 2,
-   "hestId": 658341,
-   "hest": "Niiko Lane (SE)",
-   "kusk": "Morten Friis"
-  },
   {
    "dato": "2026-12-05",
    "bane": "År",
