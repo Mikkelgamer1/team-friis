@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-06T13:20:49.582Z",
+ "opdateret": "2026-12-07T15:07:12.341Z",
  "traener": {
   "foedt": 1983,
   "hjemmebane": "Skive Trav",
@@ -4103,6 +4103,46 @@
    "loeb": 8,
    "hestId": 661320,
    "hest": "Jay Jay Zet (SE)",
+   "kusk": "Morten Friis"
+  },
+  {
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 659965,
+   "hest": "Thorin E P (DE)",
+   "kusk": "Morten Friis"
+  },
+  {
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 2,
+   "hestId": 661285,
+   "hest": "Huff N Puff (SE)",
+   "kusk": "Morten Friis"
+  },
+  {
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 3,
+   "hestId": 656994,
+   "hest": "Master K",
+   "kusk": "Morten Friis"
+  },
+  {
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 5,
+   "hestId": 638223,
+   "hest": "Diamant Østervang",
+   "kusk": "Morten Friis"
+  },
+  {
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 91,
+   "hestId": 658375,
+   "hest": "Newlady Stone",
    "kusk": "Morten Friis"
   }
  ]
