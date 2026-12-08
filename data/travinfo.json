@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-07T15:07:12.341Z",
+ "opdateret": "2026-12-08T15:26:34.460Z",
  "traener": {
   "foedt": 1983,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 231,
+   "starter": 235,
    "sejre": 28,
-   "toer": 32,
+   "toer": 33,
    "treer": 26,
    "procent": 12,
-   "praemier": 838100
+   "praemier": 844600
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 314,
+   "starter": 316,
    "sejre": 36,
-   "toer": 40,
+   "toer": 41,
    "treer": 34,
    "procent": 11,
-   "praemier": 1079750
+   "praemier": 1084750
   },
   {
    "aar": 2025,
@@ -178,7 +178,7 @@
    "foedt": "2022-04-02",
    "far": "Propulsion (US)",
    "mor": "Leet Hanover (US)",
-   "starter": 24,
+   "starter": 25,
    "placeringer": "3-3-4",
    "praemier": 624645,
    "rekord": "*12,9k 11,0ak"
@@ -191,9 +191,9 @@
    "foedt": "2021-04-14",
    "far": "Googoo Gaagaa (US)",
    "mor": "Varna",
-   "starter": 36,
+   "starter": 37,
    "placeringer": "4-6-3",
-   "praemier": 134350,
+   "praemier": 135850,
    "rekord": "*17,7m 17,7l 13,1ak 13,9am 14,9al"
   },
   {
@@ -295,10 +295,23 @@
    "foedt": "2023-05-20",
    "far": "Maharajah (SE)",
    "mor": "Wannabe",
-   "starter": 9,
+   "starter": 10,
    "placeringer": "3-1-0",
    "praemier": 36000,
    "rekord": "21,5k *18,6m 16,1am"
+  },
+  {
+   "id": 660232,
+   "navn": "Mercedes Benz (SE)",
+   "alder": 3,
+   "koen": "Hoppe",
+   "foedt": "2023-06-24",
+   "far": "Classichap (US)",
+   "mor": "Beautiful Kiss",
+   "starter": 0,
+   "placeringer": "0-0-0",
+   "praemier": 0,
+   "rekord": ""
   },
   {
    "id": 652274,
@@ -308,9 +321,9 @@
    "foedt": "2020-05-29",
    "far": "Executive Caviar (SE)",
    "mor": "M T Natalie (SE)",
-   "starter": 43,
-   "placeringer": "10-11-2",
-   "praemier": 223300,
+   "starter": 44,
+   "placeringer": "10-12-2",
+   "praemier": 228300,
    "rekord": "18,7k *15,0m 15,4l 12,4ak 13,7am 14,5al"
   },
   {
@@ -471,6 +484,54 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838585-661320",
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 8,
+   "hestId": 661320,
+   "hest": "Jay Jay Zet (SE)",
+   "placering": "0",
+   "tid": "opgag",
+   "distance": 2140,
+   "praemie": 0
+  },
+  {
+   "id": "838579-651984",
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 7,
+   "hestId": 651984,
+   "hest": "Kal El",
+   "placering": "4",
+   "tid": "16,2a",
+   "distance": 2140,
+   "praemie": 1500
+  },
+  {
+   "id": "838586-652274",
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 4,
+   "hestId": 652274,
+   "hest": "M T Top Notch (SE)",
+   "placering": "2",
+   "tid": "15,4a",
+   "distance": 2140,
+   "praemie": 5000
+  },
+  {
+   "id": "838581-656269",
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 1,
+   "hestId": 656269,
+   "hest": "Melody",
+   "placering": "0",
+   "tid": "17,7ag",
+   "distance": 2140,
+   "praemie": 0
+  },
   {
    "id": "838578-653984",
    "dato": "2026-12-05",
@@ -4074,38 +4135,6 @@
  ],
  "kommende": [
   {
-   "dato": "2026-12-07",
-   "bane": "Ål",
-   "loeb": 1,
-   "hestId": 656269,
-   "hest": "Melody",
-   "kusk": "Birger Jørgensen"
-  },
-  {
-   "dato": "2026-12-07",
-   "bane": "Ål",
-   "loeb": 4,
-   "hestId": 652274,
-   "hest": "M T Top Notch (SE)",
-   "kusk": "Morten Friis"
-  },
-  {
-   "dato": "2026-12-07",
-   "bane": "Ål",
-   "loeb": 7,
-   "hestId": 651984,
-   "hest": "Kal El",
-   "kusk": "Peter Ø. Andersen"
-  },
-  {
-   "dato": "2026-12-07",
-   "bane": "Ål",
-   "loeb": 8,
-   "hestId": 661320,
-   "hest": "Jay Jay Zet (SE)",
-   "kusk": "Morten Friis"
-  },
-  {
    "dato": "2026-12-11",
    "bane": "Sk",
    "loeb": 1,
@@ -4135,14 +4164,6 @@
    "loeb": 5,
    "hestId": 638223,
    "hest": "Diamant Østervang",
-   "kusk": "Morten Friis"
-  },
-  {
-   "dato": "2026-12-11",
-   "bane": "Sk",
-   "loeb": 91,
-   "hestId": 658375,
-   "hest": "Newlady Stone",
    "kusk": "Morten Friis"
   }
  ]
