@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-10T19:33:58.417Z",
+ "opdateret": "2026-12-11T20:46:47.989Z",
  "traener": {
   "foedt": 1983,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 235,
-   "sejre": 28,
-   "toer": 33,
+   "starter": 239,
+   "sejre": 29,
+   "toer": 34,
    "treer": 26,
    "procent": 12,
-   "praemier": 844600
+   "praemier": 862100
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 316,
-   "sejre": 36,
-   "toer": 41,
+   "starter": 322,
+   "sejre": 38,
+   "toer": 42,
    "treer": 34,
-   "procent": 11,
-   "praemier": 1084750
+   "procent": 12,
+   "praemier": 1114250
   },
   {
    "aar": 2025,
@@ -101,8 +101,8 @@
   }
  ],
  "kuskSejre": {
-  "antal": 1003,
-  "til": "2026-11-28-06"
+  "antal": 1005,
+  "til": "2026-12-11-04"
  },
  "heste": [
   {
@@ -113,9 +113,9 @@
    "foedt": "2015-05-10",
    "far": "Wishing Stone (US)",
    "mor": "Dia Østervang",
-   "starter": 115,
-   "placeringer": "15-15-19",
-   "praemier": 829919,
+   "starter": 116,
+   "placeringer": "15-16-19",
+   "praemier": 837419,
    "rekord": "14,9m 15,8l 11,6ak 11,9am 14,2al"
   },
   {
@@ -165,7 +165,7 @@
    "foedt": "2022-03-31",
    "far": "Maharajah (SE)",
    "mor": "Ballymena (SE)",
-   "starter": 10,
+   "starter": 11,
    "placeringer": "0-2-0",
    "praemier": 45037,
    "rekord": "17,1m 15,6am"
@@ -269,10 +269,10 @@
    "foedt": "2023-05-09",
    "far": "International Moni (US)",
    "mor": "Diva K",
-   "starter": 7,
+   "starter": 8,
    "placeringer": "1-0-0",
    "praemier": 18000,
-   "rekord": "19,9k 19,9m 18,0ak 18,2am"
+   "rekord": "19,9k 19,9m 18,0ak 17,6am"
   },
   {
    "id": 657569,
@@ -451,10 +451,10 @@
    "foedt": "2023-05-05",
    "far": "Tobin Kronos (IT)",
    "mor": "Jana Greenwood (DE)",
-   "starter": 1,
-   "placeringer": "0-0-0",
-   "praemier": 2500,
-   "rekord": "18,3am"
+   "starter": 2,
+   "placeringer": "1-0-0",
+   "praemier": 12500,
+   "rekord": "*17,7am"
   },
   {
    "id": 661835,
@@ -484,6 +484,54 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838624-638223",
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 5,
+   "hestId": 638223,
+   "hest": "Diamant Østervang",
+   "placering": "2",
+   "tid": "12,6a",
+   "distance": 1600,
+   "praemie": 7500
+  },
+  {
+   "id": "838627-656994",
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 3,
+   "hestId": 656994,
+   "hest": "Master K",
+   "placering": "0",
+   "tid": "17,6ag",
+   "distance": 2060,
+   "praemie": 0
+  },
+  {
+   "id": "838628-661285",
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 2,
+   "hestId": 661285,
+   "hest": "Huff N Puff (SE)",
+   "placering": "0",
+   "tid": "16,7a",
+   "distance": 2060,
+   "praemie": 0
+  },
+  {
+   "id": "838626-659965",
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 659965,
+   "hest": "Thorin E P (DE)",
+   "placering": "1",
+   "tid": "17,7a",
+   "distance": 2060,
+   "praemie": 10000
+  },
   {
    "id": "838585-661320",
    "dato": "2026-12-07",
@@ -4133,38 +4181,5 @@
    "praemie": 10000
   }
  ],
- "kommende": [
-  {
-   "dato": "2026-12-11",
-   "bane": "Sk",
-   "loeb": 1,
-   "hestId": 659965,
-   "hest": "Thorin E P (DE)",
-   "kusk": "Morten Friis"
-  },
-  {
-   "dato": "2026-12-11",
-   "bane": "Sk",
-   "loeb": 2,
-   "hestId": 661285,
-   "hest": "Huff N Puff (SE)",
-   "kusk": "Morten Friis"
-  },
-  {
-   "dato": "2026-12-11",
-   "bane": "Sk",
-   "loeb": 3,
-   "hestId": 656994,
-   "hest": "Master K",
-   "kusk": "Morten Friis"
-  },
-  {
-   "dato": "2026-12-11",
-   "bane": "Sk",
-   "loeb": 5,
-   "hestId": 638223,
-   "hest": "Diamant Østervang",
-   "kusk": "Morten Friis"
-  }
- ]
+ "kommende": []
 }
