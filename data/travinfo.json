@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-13T18:59:52.629Z",
+ "opdateret": "2026-12-14T20:44:05.977Z",
  "traener": {
   "foedt": 1983,
   "hjemmebane": "Skive Trav",
@@ -4181,5 +4181,30 @@
    "praemie": 10000
   }
  ],
- "kommende": []
+ "kommende": [
+  {
+   "dato": "2026-12-18",
+   "bane": "Ål",
+   "loeb": 2,
+   "hestId": 651984,
+   "hest": "Kal El",
+   "kusk": "Birger Jørgensen"
+  },
+  {
+   "dato": "2026-12-18",
+   "bane": "Ål",
+   "loeb": 3,
+   "hestId": 656269,
+   "hest": "Melody",
+   "kusk": "Birger Jørgensen"
+  },
+  {
+   "dato": "2026-12-18",
+   "bane": "Ål",
+   "loeb": 4,
+   "hestId": 656270,
+   "hest": "Music",
+   "kusk": "Birger Jørgensen"
+  }
+ ]
 }
