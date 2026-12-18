@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-16T15:19:28.601Z",
+ "opdateret": "2026-12-18T10:29:21.363Z",
  "traener": {
   "foedt": 1983,
   "hjemmebane": "Skive Trav",
@@ -4213,6 +4213,62 @@
    "hestId": 653984,
    "hest": "Major Love (NL)",
    "kusk": "Morten Friis"
+  },
+  {
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 657569,
+   "hest": "Mayidancenow",
+   "kusk": "Patrick Larsen"
+  },
+  {
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 659965,
+   "hest": "Thorin E P (DE)",
+   "kusk": "Morten Friis"
+  },
+  {
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 2,
+   "hestId": 661285,
+   "hest": "Huff N Puff (SE)",
+   "kusk": "Morten Friis"
+  },
+  {
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 2,
+   "hestId": 653910,
+   "hest": "Lovely Day",
+   "kusk": "Patrick Larsen"
+  },
+  {
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 4,
+   "hestId": 652943,
+   "hest": "Le Mans",
+   "kusk": "Morten Friis"
+  },
+  {
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 7,
+   "hestId": 656994,
+   "hest": "Master K",
+   "kusk": "Morten Friis"
+  },
+  {
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 7,
+   "hestId": 658341,
+   "hest": "Niiko Lane (SE)",
+   "kusk": "Patrick Larsen"
   }
  ]
 }
