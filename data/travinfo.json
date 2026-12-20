@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-19T09:59:02.906Z",
+ "opdateret": "2026-12-20T10:03:14.838Z",
  "traener": {
   "foedt": 1983,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 242,
+   "starter": 243,
    "sejre": 29,
-   "toer": 34,
+   "toer": 35,
    "treer": 26,
    "procent": 12,
-   "praemier": 864100
+   "praemier": 869100
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 323,
+   "starter": 325,
    "sejre": 38,
-   "toer": 42,
+   "toer": 43,
    "treer": 34,
    "procent": 12,
-   "praemier": 1114250
+   "praemier": 1119250
   },
   {
    "aar": 2025,
@@ -243,9 +243,9 @@
    "foedt": "2019-04-04",
    "far": "Love You (FR)",
    "mor": "Adena Boko (SE)",
-   "starter": 64,
-   "placeringer": "6-14-11",
-   "praemier": 223800,
+   "starter": 65,
+   "placeringer": "6-15-11",
+   "praemier": 228800,
    "rekord": "15,7k 16,9m 18,8l 14,4ak 16,5am"
   },
   {
@@ -484,6 +484,18 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838712-653984",
+   "dato": "2026-12-19",
+   "bane": "År",
+   "loeb": 3,
+   "hestId": 653984,
+   "hest": "Major Love (NL)",
+   "placering": "2",
+   "tid": "16,9a",
+   "distance": 1800,
+   "praemie": 5000
+  },
   {
    "id": "838671-656270",
    "dato": "2026-12-18",
@@ -4218,14 +4230,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-19",
-   "bane": "År",
-   "loeb": 3,
-   "hestId": 653984,
-   "hest": "Major Love (NL)",
-   "kusk": "Morten Friis"
-  },
   {
    "dato": "2026-12-24",
    "bane": "Sk",
