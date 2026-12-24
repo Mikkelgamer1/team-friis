@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-23T11:24:42.953Z",
+ "opdateret": "2026-12-24T11:24:42.498Z",
  "traener": {
   "foedt": 1983,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 243,
-   "sejre": 29,
+   "starter": 248,
+   "sejre": 30,
    "toer": 35,
    "treer": 26,
    "procent": 12,
-   "praemier": 869100
+   "praemier": 891350
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 325,
-   "sejre": 38,
+   "starter": 329,
+   "sejre": 39,
    "toer": 43,
    "treer": 34,
    "procent": 12,
-   "praemier": 1119250
+   "praemier": 1139000
   },
   {
    "aar": 2025,
@@ -101,8 +101,8 @@
   }
  ],
  "kuskSejre": {
-  "antal": 1005,
-  "til": "2026-12-11-04"
+  "antal": 1006,
+  "til": "2026-12-24-04"
  },
  "heste": [
   {
@@ -165,9 +165,9 @@
    "foedt": "2022-03-31",
    "far": "Maharajah (SE)",
    "mor": "Ballymena (SE)",
-   "starter": 11,
+   "starter": 12,
    "placeringer": "0-2-0",
-   "praemier": 45037,
+   "praemier": 47287,
    "rekord": "17,1m 15,6am"
   },
   {
@@ -204,9 +204,9 @@
    "foedt": "2022-04-11",
    "far": "Bvlgari Peak",
    "mor": "Gianina (SE)",
-   "starter": 27,
-   "placeringer": "5-3-4",
-   "praemier": 96923,
+   "starter": 28,
+   "placeringer": "6-3-4",
+   "praemier": 111923,
    "rekord": "16,8m 14,0ak *13,9am"
   },
   {
@@ -217,9 +217,9 @@
    "foedt": "2022-05-17",
    "far": "Great Challenger (US)",
    "mor": "Super Sille",
-   "starter": 19,
+   "starter": 20,
    "placeringer": "1-2-3",
-   "praemier": 46500,
+   "praemier": 48000,
    "rekord": "18,6k 16,8m 16,5ak 16,5am"
   },
   {
@@ -282,9 +282,9 @@
    "foedt": "2023-06-20",
    "far": "Ens Snapshot (US)",
    "mor": "Lady Pettersson",
-   "starter": 7,
+   "starter": 8,
    "placeringer": "0-1-3",
-   "praemier": 18000,
+   "praemier": 19000,
    "rekord": "19,5k 19,3m 18,7ak 16,7am"
   },
   {
@@ -451,10 +451,10 @@
    "foedt": "2023-05-05",
    "far": "Tobin Kronos (IT)",
    "mor": "Jana Greenwood (DE)",
-   "starter": 2,
+   "starter": 3,
    "placeringer": "1-0-0",
-   "praemier": 12500,
-   "rekord": "*17,7am"
+   "praemier": 15000,
+   "rekord": "18,5m *17,7am"
   },
   {
    "id": 661835,
@@ -484,6 +484,66 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838757-652943",
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 4,
+   "hestId": 652943,
+   "hest": "Le Mans",
+   "placering": "1",
+   "tid": "16,9a",
+   "distance": 2060,
+   "praemie": 15000
+  },
+  {
+   "id": "838756-653910",
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 2,
+   "hestId": 653910,
+   "hest": "Lovely Day",
+   "placering": "5",
+   "tid": "17,9a",
+   "distance": 2060,
+   "praemie": 1500
+  },
+  {
+   "id": "838756-661285",
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 2,
+   "hestId": 661285,
+   "hest": "Huff N Puff (SE)",
+   "placering": "4",
+   "tid": "17,8a",
+   "distance": 2060,
+   "praemie": 2250
+  },
+  {
+   "id": "838754-659965",
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 659965,
+   "hest": "Thorin E P (DE)",
+   "placering": "5",
+   "tid": "18,5",
+   "distance": 2020,
+   "praemie": 2500
+  },
+  {
+   "id": "838754-657569",
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 657569,
+   "hest": "Mayidancenow",
+   "placering": "8",
+   "tid": "20,3g",
+   "distance": 2020,
+   "praemie": 1000
+  },
   {
    "id": "838712-653984",
    "dato": "2026-12-19",
@@ -917,18 +977,6 @@
    "praemie": 2500
   },
   {
-   "id": "838055-653138",
-   "dato": "2026-10-30",
-   "bane": "Sk",
-   "loeb": 6,
-   "hestId": 653138,
-   "hest": "Lærke D",
-   "placering": "3",
-   "tid": "14,3a",
-   "distance": 1600,
-   "praemie": 3500
-  },
-  {
    "id": "838055-648851",
    "dato": "2026-10-30",
    "bane": "Sk",
@@ -939,6 +987,18 @@
    "tid": "14,8a",
    "distance": 1600,
    "praemie": 0
+  },
+  {
+   "id": "838055-653138",
+   "dato": "2026-10-30",
+   "bane": "Sk",
+   "loeb": 6,
+   "hestId": 653138,
+   "hest": "Lærke D",
+   "placering": "3",
+   "tid": "14,3a",
+   "distance": 1600,
+   "praemie": 3500
   },
   {
    "id": "838054-653910",
@@ -1049,18 +1109,6 @@
    "praemie": 0
   },
   {
-   "id": "837657-661285",
-   "dato": "2026-10-07",
-   "bane": "Sk",
-   "loeb": 4,
-   "hestId": 661285,
-   "hest": "Huff N Puff (SE)",
-   "placering": "0",
-   "tid": "17,9ag",
-   "distance": 2060,
-   "praemie": 0
-  },
-  {
    "id": "837657-653910",
    "dato": "2026-10-07",
    "bane": "Sk",
@@ -1069,6 +1117,18 @@
    "hest": "Lovely Day",
    "placering": "0",
    "tid": "18,1a",
+   "distance": 2060,
+   "praemie": 0
+  },
+  {
+   "id": "837657-661285",
+   "dato": "2026-10-07",
+   "bane": "Sk",
+   "loeb": 4,
+   "hestId": 661285,
+   "hest": "Huff N Puff (SE)",
+   "placering": "0",
+   "tid": "17,9ag",
    "distance": 2060,
    "praemie": 0
   },
@@ -1085,18 +1145,6 @@
    "praemie": 2000
   },
   {
-   "id": "837652-657569",
-   "dato": "2026-10-07",
-   "bane": "Sk",
-   "loeb": 1,
-   "hestId": 657569,
-   "hest": "Mayidancenow",
-   "placering": "2",
-   "tid": "20,1",
-   "distance": 2000,
-   "praemie": 5000
-  },
-  {
    "id": "837652-658341",
    "dato": "2026-10-07",
    "bane": "Sk",
@@ -1107,6 +1155,18 @@
    "tid": "19,6",
    "distance": 2020,
    "praemie": 0
+  },
+  {
+   "id": "837652-657569",
+   "dato": "2026-10-07",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 657569,
+   "hest": "Mayidancenow",
+   "placering": "2",
+   "tid": "20,1",
+   "distance": 2000,
+   "praemie": 5000
   },
   {
    "id": "837613-654259",
@@ -1769,18 +1829,6 @@
    "praemie": 3500
   },
   {
-   "id": "836301-654259",
-   "dato": "2026-07-24",
-   "bane": "År",
-   "loeb": 4,
-   "hestId": 654259,
-   "hest": "Licorice Cash",
-   "placering": "3",
-   "tid": "15,2a",
-   "distance": 1800,
-   "praemie": 12250
-  },
-  {
    "id": "836301-653984",
    "dato": "2026-07-24",
    "bane": "År",
@@ -1791,6 +1839,18 @@
    "tid": "14,9a",
    "distance": 1800,
    "praemie": 35000
+  },
+  {
+   "id": "836301-654259",
+   "dato": "2026-07-24",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 654259,
+   "hest": "Licorice Cash",
+   "placering": "3",
+   "tid": "15,2a",
+   "distance": 1800,
+   "praemie": 12250
   },
   {
    "id": "836304-638223",
@@ -1865,18 +1925,6 @@
    "praemie": 3000
   },
   {
-   "id": "836133-658341",
-   "dato": "2026-07-18",
-   "bane": "År",
-   "loeb": 2,
-   "hestId": 658341,
-   "hest": "Niiko Lane (SE)",
-   "placering": "2",
-   "tid": "19,4",
-   "distance": 1800,
-   "praemie": 4000
-  },
-  {
    "id": "836133-656994",
    "dato": "2026-07-18",
    "bane": "År",
@@ -1887,6 +1935,18 @@
    "tid": "19,9",
    "distance": 1800,
    "praemie": 2000
+  },
+  {
+   "id": "836133-658341",
+   "dato": "2026-07-18",
+   "bane": "År",
+   "loeb": 2,
+   "hestId": 658341,
+   "hest": "Niiko Lane (SE)",
+   "placering": "2",
+   "tid": "19,4",
+   "distance": 1800,
+   "praemie": 4000
   },
   {
    "id": "835958-649680",
@@ -2081,16 +2141,16 @@
    "praemie": 0
   },
   {
-   "id": "835580-654160",
+   "id": "835580-654259",
    "dato": "2026-06-20",
    "bane": "År",
    "loeb": 4,
-   "hestId": 654160,
-   "hest": "Lasse Højgård",
-   "placering": "0",
-   "tid": "17,8a",
+   "hestId": 654259,
+   "hest": "Licorice Cash",
+   "placering": "2",
+   "tid": "16,5a",
    "distance": 2360,
-   "praemie": 0
+   "praemie": 18750
   },
   {
    "id": "835580-654093",
@@ -2105,16 +2165,16 @@
    "praemie": 3750
   },
   {
-   "id": "835580-654259",
+   "id": "835580-654160",
    "dato": "2026-06-20",
    "bane": "År",
    "loeb": 4,
-   "hestId": 654259,
-   "hest": "Licorice Cash",
-   "placering": "2",
-   "tid": "16,5a",
+   "hestId": 654160,
+   "hest": "Lasse Højgård",
+   "placering": "0",
+   "tid": "17,8a",
    "distance": 2360,
-   "praemie": 18750
+   "praemie": 0
   },
   {
    "id": "835544-656270",
@@ -2213,18 +2273,6 @@
    "praemie": 10000
   },
   {
-   "id": "835375-659168",
-   "dato": "2026-06-10",
-   "bane": "Sk",
-   "loeb": 4,
-   "hestId": 659168,
-   "hest": "Milk And Alcohole (SE)",
-   "placering": "0",
-   "tid": "18,3a",
-   "distance": 2060,
-   "praemie": 0
-  },
-  {
    "id": "835375-653592",
    "dato": "2026-06-10",
    "bane": "Sk",
@@ -2237,14 +2285,14 @@
    "praemie": 5000
   },
   {
-   "id": "835374-661285",
+   "id": "835375-659168",
    "dato": "2026-06-10",
    "bane": "Sk",
-   "loeb": 3,
-   "hestId": 661285,
-   "hest": "Huff N Puff (SE)",
+   "loeb": 4,
+   "hestId": 659168,
+   "hest": "Milk And Alcohole (SE)",
    "placering": "0",
-   "tid": "17,8a",
+   "tid": "18,3a",
    "distance": 2060,
    "praemie": 0
   },
@@ -2259,6 +2307,18 @@
    "tid": "16,2a",
    "distance": 2060,
    "praemie": 5000
+  },
+  {
+   "id": "835374-661285",
+   "dato": "2026-06-10",
+   "bane": "Sk",
+   "loeb": 3,
+   "hestId": 661285,
+   "hest": "Huff N Puff (SE)",
+   "placering": "0",
+   "tid": "17,8a",
+   "distance": 2060,
+   "praemie": 0
   },
   {
    "id": "835273-647771",
@@ -2285,18 +2345,6 @@
    "praemie": 0
   },
   {
-   "id": "835263-654093",
-   "dato": "2026-06-04",
-   "bane": "År",
-   "loeb": 2,
-   "hestId": 654093,
-   "hest": "Letsdance",
-   "placering": "4",
-   "tid": "18,1a",
-   "distance": 2360,
-   "praemie": 3000
-  },
-  {
    "id": "835263-654259",
    "dato": "2026-06-04",
    "bane": "År",
@@ -2307,6 +2355,18 @@
    "tid": "18,1a",
    "distance": 2360,
    "praemie": 2000
+  },
+  {
+   "id": "835263-654093",
+   "dato": "2026-06-04",
+   "bane": "År",
+   "loeb": 2,
+   "hestId": 654093,
+   "hest": "Letsdance",
+   "placering": "4",
+   "tid": "18,1a",
+   "distance": 2360,
+   "praemie": 3000
   },
   {
    "id": "835191-649680",
@@ -2537,16 +2597,16 @@
    "praemie": 0
   },
   {
-   "id": "834574-648851",
+   "id": "834574-659168",
    "dato": "2026-05-06",
    "bane": "Sk",
    "loeb": 6,
-   "hestId": 648851,
-   "hest": "Imagine Light",
-   "placering": "2",
-   "tid": "17,0a",
+   "hestId": 659168,
+   "hest": "Milk And Alcohole (SE)",
+   "placering": "0",
+   "tid": "17,3a",
    "distance": 2060,
-   "praemie": 5000
+   "praemie": 0
   },
   {
    "id": "834574-654093",
@@ -2561,16 +2621,16 @@
    "praemie": 3500
   },
   {
-   "id": "834574-659168",
+   "id": "834574-648851",
    "dato": "2026-05-06",
    "bane": "Sk",
    "loeb": 6,
-   "hestId": 659168,
-   "hest": "Milk And Alcohole (SE)",
-   "placering": "0",
-   "tid": "17,3a",
+   "hestId": 648851,
+   "hest": "Imagine Light",
+   "placering": "2",
+   "tid": "17,0a",
    "distance": 2060,
-   "praemie": 0
+   "praemie": 5000
   },
   {
    "id": "834573-651999",
@@ -2849,18 +2909,6 @@
    "praemie": 350
   },
   {
-   "id": "833984-653592",
-   "dato": "2026-04-04",
-   "bane": "Sk",
-   "loeb": 6,
-   "hestId": 653592,
-   "hest": "Luigi Cæsar",
-   "placering": "d",
-   "tid": "tr3a",
-   "distance": 2060,
-   "praemie": 0
-  },
-  {
    "id": "833984-651984",
    "dato": "2026-04-04",
    "bane": "Sk",
@@ -2871,6 +2919,18 @@
    "tid": "15,0a",
    "distance": 2060,
    "praemie": 12250
+  },
+  {
+   "id": "833984-653592",
+   "dato": "2026-04-04",
+   "bane": "Sk",
+   "loeb": 6,
+   "hestId": 653592,
+   "hest": "Luigi Cæsar",
+   "placering": "d",
+   "tid": "tr3a",
+   "distance": 2060,
+   "praemie": 0
   },
   {
    "id": "833978-638223",
@@ -3017,18 +3077,6 @@
    "praemie": 3000
   },
   {
-   "id": "833684-654259",
-   "dato": "2026-03-20",
-   "bane": "År",
-   "loeb": 4,
-   "hestId": 654259,
-   "hest": "Licorice Cash",
-   "placering": "5",
-   "tid": "16,9a",
-   "distance": 2300,
-   "praemie": 2000
-  },
-  {
    "id": "833684-653984",
    "dato": "2026-03-20",
    "bane": "År",
@@ -3039,6 +3087,18 @@
    "tid": "16,7a",
    "distance": 2300,
    "praemie": 5000
+  },
+  {
+   "id": "833684-654259",
+   "dato": "2026-03-20",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 654259,
+   "hest": "Licorice Cash",
+   "placering": "5",
+   "tid": "16,9a",
+   "distance": 2300,
+   "praemie": 2000
   },
   {
    "id": "833681-653592",
@@ -3449,18 +3509,6 @@
    "praemie": 7500
   },
   {
-   "id": "832937-654259",
-   "dato": "2025-12-29",
-   "bane": "Sk",
-   "loeb": 5,
-   "hestId": 654259,
-   "hest": "Licorice Cash",
-   "placering": "6",
-   "tid": "13,3a",
-   "distance": 1600,
-   "praemie": 3000
-  },
-  {
    "id": "832937-648851",
    "dato": "2025-12-29",
    "bane": "Sk",
@@ -3483,6 +3531,18 @@
    "tid": "13,1a",
    "distance": 1600,
    "praemie": 7500
+  },
+  {
+   "id": "832937-654259",
+   "dato": "2025-12-29",
+   "bane": "Sk",
+   "loeb": 5,
+   "hestId": 654259,
+   "hest": "Licorice Cash",
+   "placering": "6",
+   "tid": "13,3a",
+   "distance": 1600,
+   "praemie": 3000
   },
   {
    "id": "832928-647771",
@@ -3521,18 +3581,6 @@
    "praemie": 0
   },
   {
-   "id": "832844-652016",
-   "dato": "2025-12-19",
-   "bane": "År",
-   "loeb": 4,
-   "hestId": 652016,
-   "hest": "Kryds Ved Støjberg",
-   "placering": "0",
-   "tid": "18,2a",
-   "distance": 1800,
-   "praemie": 0
-  },
-  {
    "id": "832844-654160",
    "dato": "2025-12-19",
    "bane": "År",
@@ -3541,6 +3589,18 @@
    "hest": "Lasse Højgård",
    "placering": "0",
    "tid": "17,2a",
+   "distance": 1800,
+   "praemie": 0
+  },
+  {
+   "id": "832844-652016",
+   "dato": "2025-12-19",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 652016,
+   "hest": "Kryds Ved Støjberg",
+   "placering": "0",
+   "tid": "18,2a",
    "distance": 1800,
    "praemie": 0
   },
@@ -3617,6 +3677,18 @@
    "praemie": 0
   },
   {
+   "id": "832762-648851",
+   "dato": "2025-12-15",
+   "bane": "Sk",
+   "loeb": 3,
+   "hestId": 648851,
+   "hest": "Imagine Light",
+   "placering": "4",
+   "tid": "16,2a",
+   "distance": 2060,
+   "praemie": 1100
+  },
+  {
    "id": "832762-653592",
    "dato": "2025-12-15",
    "bane": "Sk",
@@ -3639,18 +3711,6 @@
    "tid": "15,9a",
    "distance": 2060,
    "praemie": 3750
-  },
-  {
-   "id": "832762-648851",
-   "dato": "2025-12-15",
-   "bane": "Sk",
-   "loeb": 3,
-   "hestId": 648851,
-   "hest": "Imagine Light",
-   "placering": "4",
-   "tid": "16,2a",
-   "distance": 2060,
-   "praemie": 1100
   },
   {
    "id": "832760-651999",
@@ -4230,46 +4290,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-24",
-   "bane": "Sk",
-   "loeb": 1,
-   "hestId": 657569,
-   "hest": "Mayidancenow",
-   "kusk": "Patrick Larsen"
-  },
-  {
-   "dato": "2026-12-24",
-   "bane": "Sk",
-   "loeb": 1,
-   "hestId": 659965,
-   "hest": "Thorin E P (DE)",
-   "kusk": "Morten Friis"
-  },
-  {
-   "dato": "2026-12-24",
-   "bane": "Sk",
-   "loeb": 2,
-   "hestId": 661285,
-   "hest": "Huff N Puff (SE)",
-   "kusk": "Morten Friis"
-  },
-  {
-   "dato": "2026-12-24",
-   "bane": "Sk",
-   "loeb": 2,
-   "hestId": 653910,
-   "hest": "Lovely Day",
-   "kusk": "Patrick Larsen"
-  },
-  {
-   "dato": "2026-12-24",
-   "bane": "Sk",
-   "loeb": 4,
-   "hestId": 652943,
-   "hest": "Le Mans",
-   "kusk": "Morten Friis"
-  },
   {
    "dato": "2026-12-24",
    "bane": "Sk",
