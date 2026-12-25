@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-24T11:24:42.498Z",
+ "opdateret": "2026-12-25T11:28:34.508Z",
  "traener": {
   "foedt": 1983,
   "hjemmebane": "Skive Trav",
@@ -9,7 +9,7 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 248,
+   "starter": 250,
    "sejre": 30,
    "toer": 35,
    "treer": 26,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 329,
+   "starter": 332,
    "sejre": 39,
-   "toer": 43,
+   "toer": 44,
    "treer": 34,
    "procent": 12,
-   "praemier": 1139000
+   "praemier": 1148750
   },
   {
    "aar": 2025,
@@ -269,7 +269,7 @@
    "foedt": "2023-05-09",
    "far": "International Moni (US)",
    "mor": "Diva K",
-   "starter": 8,
+   "starter": 9,
    "placeringer": "1-0-0",
    "praemier": 18000,
    "rekord": "19,9k 19,9m 18,0ak 17,6am"
@@ -373,7 +373,7 @@
    "foedt": "2023-05-22",
    "far": "International Moni (US)",
    "mor": "Tango Brodda (SE)",
-   "starter": 10,
+   "starter": 11,
    "placeringer": "1-1-1",
    "praemier": 15500,
    "rekord": "19,4k 18,9m 17,1ak 16,4am"
@@ -484,6 +484,30 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838755-656994",
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 7,
+   "hestId": 656994,
+   "hest": "Master K",
+   "placering": "0",
+   "tid": "19,9ag",
+   "distance": 2060,
+   "praemie": 0
+  },
+  {
+   "id": "838755-658341",
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 7,
+   "hestId": 658341,
+   "hest": "Niiko Lane (SE)",
+   "placering": "0",
+   "tid": "19,7a",
+   "distance": 2060,
+   "praemie": 0
+  },
   {
    "id": "838757-652943",
    "dato": "2026-12-24",
@@ -4290,22 +4314,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-24",
-   "bane": "Sk",
-   "loeb": 7,
-   "hestId": 656994,
-   "hest": "Master K",
-   "kusk": "Morten Friis"
-  },
-  {
-   "dato": "2026-12-24",
-   "bane": "Sk",
-   "loeb": 7,
-   "hestId": 658341,
-   "hest": "Niiko Lane (SE)",
-   "kusk": "Patrick Larsen"
-  },
   {
    "dato": "2026-12-29",
    "bane": "Ål",
