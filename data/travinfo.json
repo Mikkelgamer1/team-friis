@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-26T10:55:33.299Z",
+ "opdateret": "2026-12-29T12:24:12.144Z",
  "traener": {
   "foedt": 1983,
   "hjemmebane": "Skive Trav",
@@ -4344,6 +4344,14 @@
    "loeb": 6,
    "hestId": 653984,
    "hest": "Major Love (NL)",
+   "kusk": "Morten Friis"
+  },
+  {
+   "dato": "2027-01-04",
+   "bane": "Sk",
+   "loeb": 2,
+   "hestId": 653910,
+   "hest": "Lovely Day",
    "kusk": "Morten Friis"
   }
  ]
