@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T12:24:12.144Z",
+ "opdateret": "2026-12-31T12:13:11.830Z",
  "traener": {
   "foedt": 1983,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 250,
+   "starter": 254,
    "sejre": 30,
    "toer": 35,
    "treer": 26,
    "procent": 12,
-   "praemier": 891350
+   "praemier": 892850
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 332,
+   "starter": 341,
    "sejre": 39,
    "toer": 44,
-   "treer": 34,
-   "procent": 12,
-   "praemier": 1148750
+   "treer": 35,
+   "procent": 11,
+   "praemier": 1164250
   },
   {
    "aar": 2025,
@@ -113,7 +113,7 @@
    "foedt": "2015-05-10",
    "far": "Wishing Stone (US)",
    "mor": "Dia Østervang",
-   "starter": 116,
+   "starter": 117,
    "placeringer": "15-16-19",
    "praemier": 837419,
    "rekord": "14,9m 15,8l 11,6ak 11,9am 14,2al"
@@ -152,7 +152,7 @@
    "foedt": "2019-06-27",
    "far": "Ens Snapshot (US)",
    "mor": "Optimal Sensei",
-   "starter": 56,
+   "starter": 57,
    "placeringer": "9-13-7",
    "praemier": 400248,
    "rekord": "19,2k *13,1m 14,3l 11,7ak 12,5am"
@@ -243,9 +243,9 @@
    "foedt": "2019-04-04",
    "far": "Love You (FR)",
    "mor": "Adena Boko (SE)",
-   "starter": 65,
+   "starter": 66,
    "placeringer": "6-15-11",
-   "praemier": 228800,
+   "praemier": 230300,
    "rekord": "15,7k 16,9m 18,8l 14,4ak 16,5am"
   },
   {
@@ -321,7 +321,7 @@
    "foedt": "2020-05-29",
    "far": "Executive Caviar (SE)",
    "mor": "M T Natalie (SE)",
-   "starter": 44,
+   "starter": 45,
    "placeringer": "10-12-2",
    "praemier": 228300,
    "rekord": "18,7k *15,0m 15,4l 12,4ak 13,7am 14,5al"
@@ -484,6 +484,54 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838839-653984",
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 6,
+   "hestId": 653984,
+   "hest": "Major Love (NL)",
+   "placering": "5",
+   "tid": "15,6a",
+   "distance": 1800,
+   "praemie": 1500
+  },
+  {
+   "id": "838833-652274",
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 11,
+   "hestId": 652274,
+   "hest": "M T Top Notch (SE)",
+   "placering": "d",
+   "tid": "ga",
+   "distance": 2140,
+   "praemie": 0
+  },
+  {
+   "id": "838832-638223",
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 10,
+   "hestId": 638223,
+   "hest": "Diamant Østervang",
+   "placering": "0",
+   "tid": "13,7a",
+   "distance": 2140,
+   "praemie": 0
+  },
+  {
+   "id": "838828-647771",
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 4,
+   "hestId": 647771,
+   "hest": "Hokita",
+   "placering": "d",
+   "tid": "ga",
+   "distance": 2140,
+   "praemie": 0
+  },
   {
    "id": "838755-656994",
    "dato": "2026-12-24",
@@ -4314,38 +4362,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-29",
-   "bane": "Ål",
-   "loeb": 4,
-   "hestId": 647771,
-   "hest": "Hokita",
-   "kusk": "Morten Friis"
-  },
-  {
-   "dato": "2026-12-29",
-   "bane": "Ål",
-   "loeb": 10,
-   "hestId": 638223,
-   "hest": "Diamant Østervang",
-   "kusk": "Morten Friis"
-  },
-  {
-   "dato": "2026-12-29",
-   "bane": "Ål",
-   "loeb": 11,
-   "hestId": 652274,
-   "hest": "M T Top Notch (SE)",
-   "kusk": "Morten Friis"
-  },
-  {
-   "dato": "2026-12-30",
-   "bane": "År",
-   "loeb": 6,
-   "hestId": 653984,
-   "hest": "Major Love (NL)",
-   "kusk": "Morten Friis"
-  },
   {
    "dato": "2027-01-04",
    "bane": "Sk",
