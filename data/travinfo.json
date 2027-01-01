@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T12:13:11.830Z",
+ "opdateret": "2027-01-01T12:42:20.407Z",
  "traener": {
   "foedt": 1983,
   "hjemmebane": "Skive Trav",
@@ -7,6 +7,15 @@
   "farver": "Sort/blå/grøn/logo"
  },
  "traenerStatistik": [
+  {
+   "aar": 2027,
+   "starter": 0,
+   "sejre": 0,
+   "toer": 0,
+   "treer": 0,
+   "procent": 0,
+   "praemier": 0
+  },
   {
    "aar": 2026,
    "starter": 254,
@@ -42,18 +51,18 @@
    "treer": 32,
    "procent": 8,
    "praemier": 782641
-  },
-  {
-   "aar": 2022,
-   "starter": 206,
-   "sejre": 24,
-   "toer": 27,
-   "treer": 38,
-   "procent": 12,
-   "praemier": 955895
   }
  ],
  "kuskStatistik": [
+  {
+   "aar": 2027,
+   "starter": 0,
+   "sejre": 0,
+   "toer": 0,
+   "treer": 0,
+   "procent": 0,
+   "praemier": 0
+  },
   {
    "aar": 2026,
    "starter": 341,
@@ -89,15 +98,6 @@
    "treer": 45,
    "procent": 8,
    "praemier": 1055865
-  },
-  {
-   "aar": 2022,
-   "starter": 346,
-   "sejre": 30,
-   "toer": 35,
-   "treer": 53,
-   "procent": 9,
-   "praemier": 1119696
   }
  ],
  "kuskSejre": {
@@ -108,7 +108,7 @@
   {
    "id": 638223,
    "navn": "Diamant Østervang",
-   "alder": 11,
+   "alder": 12,
    "koen": "Vallak",
    "foedt": "2015-05-10",
    "far": "Wishing Stone (US)",
@@ -121,7 +121,7 @@
   {
    "id": 661323,
    "navn": "Ecurie Hangover (SE)",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hingst",
    "foedt": "2025-03-18",
    "far": "Ecurie D",
@@ -134,7 +134,7 @@
   {
    "id": 661790,
    "navn": "Elijah Wibb (SE)",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hingst",
    "foedt": "2025-04-19",
    "far": "Readly Express (SE)",
@@ -147,7 +147,7 @@
   {
    "id": 647771,
    "navn": "Hokita",
-   "alder": 7,
+   "alder": 8,
    "koen": "Hoppe",
    "foedt": "2019-06-27",
    "far": "Ens Snapshot (US)",
@@ -160,7 +160,7 @@
   {
    "id": 661285,
    "navn": "Huff N Puff (SE)",
-   "alder": 4,
+   "alder": 5,
    "koen": "Vallak",
    "foedt": "2022-03-31",
    "far": "Maharajah (SE)",
@@ -173,7 +173,7 @@
   {
    "id": 661320,
    "navn": "Jay Jay Zet (SE)",
-   "alder": 4,
+   "alder": 5,
    "koen": "Vallak",
    "foedt": "2022-04-02",
    "far": "Propulsion (US)",
@@ -186,7 +186,7 @@
   {
    "id": 651984,
    "navn": "Kal El",
-   "alder": 5,
+   "alder": 6,
    "koen": "Vallak",
    "foedt": "2021-04-14",
    "far": "Googoo Gaagaa (US)",
@@ -199,7 +199,7 @@
   {
    "id": 652943,
    "navn": "Le Mans",
-   "alder": 4,
+   "alder": 5,
    "koen": "Vallak",
    "foedt": "2022-04-11",
    "far": "Bvlgari Peak",
@@ -212,7 +212,7 @@
   {
    "id": 653910,
    "navn": "Lovely Day",
-   "alder": 4,
+   "alder": 5,
    "koen": "Vallak",
    "foedt": "2022-05-17",
    "far": "Great Challenger (US)",
@@ -225,7 +225,7 @@
   {
    "id": 653138,
    "navn": "Lærke D",
-   "alder": 4,
+   "alder": 5,
    "koen": "Hoppe",
    "foedt": "2022-04-19",
    "far": "Gentle Tilly (SE)",
@@ -238,7 +238,7 @@
   {
    "id": 653984,
    "navn": "Major Love (NL)",
-   "alder": 7,
+   "alder": 8,
    "koen": "Vallak",
    "foedt": "2019-04-04",
    "far": "Love You (FR)",
@@ -251,7 +251,7 @@
   {
    "id": 661894,
    "navn": "Malia Wynn (SE)",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hoppe",
    "foedt": "2025-04-28",
    "far": "Calgary Games (SE)",
@@ -264,7 +264,7 @@
   {
    "id": 656994,
    "navn": "Master K",
-   "alder": 3,
+   "alder": 4,
    "koen": "Vallak",
    "foedt": "2023-05-09",
    "far": "International Moni (US)",
@@ -277,7 +277,7 @@
   {
    "id": 657569,
    "navn": "MayIdancenow",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hoppe",
    "foedt": "2023-06-20",
    "far": "Ens Snapshot (US)",
@@ -290,7 +290,7 @@
   {
    "id": 656269,
    "navn": "Melody",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hoppe",
    "foedt": "2023-05-20",
    "far": "Maharajah (SE)",
@@ -303,7 +303,7 @@
   {
    "id": 660232,
    "navn": "Mercedes Benz (SE)",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hoppe",
    "foedt": "2023-06-24",
    "far": "Classichap (US)",
@@ -316,7 +316,7 @@
   {
    "id": 652274,
    "navn": "M T Top Notch (SE)",
-   "alder": 6,
+   "alder": 7,
    "koen": "Hingst",
    "foedt": "2020-05-29",
    "far": "Executive Caviar (SE)",
@@ -329,7 +329,7 @@
   {
    "id": 656270,
    "navn": "Music",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hoppe",
    "foedt": "2023-05-10",
    "far": "Brillantissime (FR)",
@@ -342,7 +342,7 @@
   {
    "id": 657899,
    "navn": "Natif de Sabum",
-   "alder": 2,
+   "alder": 3,
    "koen": "Vallak",
    "foedt": "2024-04-02",
    "far": "Classichap (US)",
@@ -355,7 +355,7 @@
   {
    "id": 658375,
    "navn": "Newlady Stone",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hoppe",
    "foedt": "2024-05-18",
    "far": "Wishing Stone (US)",
@@ -368,7 +368,7 @@
   {
    "id": 658341,
    "navn": "Niiko Lane (SE)",
-   "alder": 3,
+   "alder": 4,
    "koen": "Vallak",
    "foedt": "2023-05-22",
    "far": "International Moni (US)",
@@ -381,7 +381,7 @@
   {
    "id": 658589,
    "navn": "Niko K",
-   "alder": 2,
+   "alder": 3,
    "koen": "Vallak",
    "foedt": "2024-06-22",
    "far": "Great Challenger (US)",
@@ -394,7 +394,7 @@
   {
    "id": 658953,
    "navn": "Noabelle",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hoppe",
    "foedt": "2024-05-29",
    "far": "Don Fanucci Zet (SE)",
@@ -407,7 +407,7 @@
   {
    "id": 660175,
    "navn": "Oboy Ice",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hingst",
    "foedt": "2025-04-11",
    "far": "Volstead (US)",
@@ -420,7 +420,7 @@
   {
    "id": 660020,
    "navn": "Ouverture",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hoppe",
    "foedt": "2025-05-24",
    "far": "Enterprise (US)",
@@ -433,7 +433,7 @@
   {
    "id": 660589,
    "navn": "Tactical Hangover (SE)",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hingst",
    "foedt": "2024-03-22",
    "far": "Tactical Landing (US)",
@@ -446,7 +446,7 @@
   {
    "id": 659965,
    "navn": "Thorin E P (DE)",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hingst",
    "foedt": "2023-05-05",
    "far": "Tobin Kronos (IT)",
@@ -459,7 +459,7 @@
   {
    "id": 661835,
    "navn": "Tinka Schermer (SE)",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hoppe",
    "foedt": "2025-04-17",
    "far": "Ecurie D",
@@ -472,7 +472,7 @@
   {
    "id": 660237,
    "navn": "Unicorn (SE)",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hingst",
    "foedt": "2024-04-14",
    "far": "Googoo Gaagaa (US)",
